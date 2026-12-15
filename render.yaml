@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ultimate-blockverse-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: NODE_ENV=production npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ALLOWED_ORIGINS
+        value: https://brilliant-sawine-1f474c.netlify.app
+      - key: SESSION_SECRET
+        generateValue: true

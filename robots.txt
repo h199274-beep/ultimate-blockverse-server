@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brilliant-sawine-1f474c.netlify.app/sitemap.xml

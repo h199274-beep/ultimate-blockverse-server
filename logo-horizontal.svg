@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 128" width="620" height="128" role="img" aria-label="THE ULTIMATE BLOCKVERSE .io">
+  <defs>
+    <radialGradient id="hPortal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="30%" stop-color="#38bdf8"/>
+      <stop offset="68%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="hTextMain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="hTextIo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <!-- Transparent background horizontal logo -->
+  <g transform="translate(10, 8)">
+    <polygon points="56,6 102,32 102,80 56,106 10,80 10,32" fill="#090f24" stroke="url(#hEdge)" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="56" cy="56" r="38" fill="url(#hPortal)"/>
+    <line x1="10" y1="32" x2="56" y2="56" stroke="#67e8f9" stroke-width="3.6"/>
+    <line x1="102" y1="32" x2="56" y2="56" stroke="#a855f7" stroke-width="3.6"/>
+    <line x1="56" y1="56" x2="56" y2="106" stroke="#38bdf8" stroke-width="4"/>
+    <circle cx="56" cy="57" r="20" fill="none" stroke="#67e8f9" stroke-width="3.6" stroke-dasharray="30 11" stroke-linecap="round"/>
+    <circle cx="56" cy="57" r="12" fill="none" stroke="#c084fc" stroke-width="3.2" stroke-dasharray="18 8" stroke-linecap="round"/>
+    <circle cx="56" cy="57" r="5.5" fill="#ffffff"/>
+    <polygon points="78,28 86,32.5 86,41 78,45.5 70,41 70,32.5" fill="#38bdf8" stroke="#e0f2fe" stroke-width="1.5"/>
+  </g>
+  <text x="134" y="42" fill="#7dd3fc" font-family="'Chakra Petch', 'Orbitron', system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="6">THE ULTIMATE</text>
+  <text x="132" y="96" fill="url(#hTextMain)" font-family="'Chakra Petch', 'Orbitron', system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="2">BLOCKVERSE</text>
+  <text x="518" y="96" fill="url(#hTextIo)" font-family="'Chakra Petch', 'Orbitron', system-ui, sans-serif" font-size="44" font-weight="700" letter-spacing="1">.io</text>
+</svg>
